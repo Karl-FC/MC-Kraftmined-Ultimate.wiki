@@ -1,8 +1,8 @@
-# Welcome to Kraftmined!
+#Kraftmined!
 
 
 ## Overview
-Kraftmined, the ultimate game-changing modpack for Minecraft! Dive into a world where the ordinary becomes extraordinary with a collection of wild, cursed, and inventive mods designed to elevate your Minecraft experience. Kraftmined isn't just a single mod; it's an amalgamation of my other mods that bring new dimensions, challenges, and brainrot to your gameplay.
+Welcome to Kraftmined! the ultimate game-changing modpack for Minecraft! Dive into a world where the ordinary becomes extraordinary with a collection of wild, cursed, and inventive mods designed to elevate your Minecraft experience. Kraftmined isn't just a single mod; it's an amalgamation of my other mods that bring new dimensions, challenges, and brainrot to your gameplay.
 
 ## Submods
 ### Encharted Enchantments
